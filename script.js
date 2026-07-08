@@ -8,9 +8,9 @@ const n3 = 20;
 const n4 = 5;
 
 // Check if numbers equal 50
-const numbersEqual50 = n1 + n2 + n3 + n4 === 50;
+const isSum50 = n1 + n2 + n3 + n4 == 50;
 
-console.log("Do the numbers equal 50? " + numbersEqual50);
+console.log("Do the numbers equal 50? " + isSum50);
 
 // Check if numbers are divisible by 5
 const divisibleBy5 =
